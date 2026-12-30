@@ -1,0 +1,22 @@
+identity:
+  name: list_central_banks
+  author: allratestoday
+  label:
+    en_US: List Central Banks
+description:
+  human:
+    en_US: Find the code of a central bank or tax authority.
+  llm: List the central banks and the tax and customs authorities available, with their codes. Use search to filter by country, name or currency.
+parameters:
+  - name: search
+    type: string
+    required: false
+    form: llm
+    label:
+      en_US: Search
+    human_description:
+      en_US: Country, name or currency, for example India.
+    llm_description: Text to filter by, matched against code, name, country and home currency, for example India or INR.
+extra:
+  python:
+    source: tools/list_central_banks.py

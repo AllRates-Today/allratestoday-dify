@@ -1,0 +1,41 @@
+identity:
+  name: convert_currency
+  author: allratestoday
+  label:
+    en_US: Convert Currency
+description:
+  human:
+    en_US: Convert an amount at the current mid-market rate.
+  llm: Convert an amount from one currency to another at the current mid-market exchange rate. Also use it to look up the current rate. For an official central bank rate use get_central_bank_rate.
+parameters:
+  - name: source
+    type: string
+    required: true
+    form: llm
+    label:
+      en_US: From currency
+    human_description:
+      en_US: Three-letter currency code, for example USD.
+    llm_description: ISO 4217 code of the currency to convert from, for example USD.
+  - name: target
+    type: string
+    required: true
+    form: llm
+    label:
+      en_US: To currency
+    human_description:
+      en_US: Three-letter currency code, for example EUR.
+    llm_description: ISO 4217 code of the currency to convert to, for example EUR.
+  - name: amount
+    type: number
+    required: false
+    default: 1
+    form: llm
+    label:
+      en_US: Amount
+    human_description:
+      en_US: The amount to convert. The default is 1.
+    llm_description: The amount in the source currency. Defaults to 1.
+extra:
+  python:
+    source: tools/convert_currency.py

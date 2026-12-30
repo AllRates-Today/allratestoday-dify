@@ -1,0 +1,28 @@
+identity:
+  author: allratestoday
+  name: allratestoday
+  label:
+    en_US: AllRatesToday
+  description:
+    en_US: Official central bank exchange rates and live mid-market currency rates.
+  icon: icon.png
+  tags:
+    - finance
+credentials_for_provider:
+  api_key:
+    type: secret-input
+    required: true
+    label:
+      en_US: AllRatesToday API key
+    placeholder:
+      en_US: Enter your AllRatesToday API key
+    help:
+      en_US: Create a free API key at allratestoday.com
+    url: https://allratestoday.com/register
+tools:
+  - tools/convert_currency.yaml
+  - tools/get_central_bank_rate.yaml
+  - tools/list_central_banks.yaml
+extra:
+  python:
+    source: provider/allratestoday.py

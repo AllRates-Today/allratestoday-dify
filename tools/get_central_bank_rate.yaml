@@ -1,0 +1,40 @@
+identity:
+  name: get_central_bank_rate
+  author: allratestoday
+  label:
+    en_US: Get Central Bank Rate
+description:
+  human:
+    en_US: Get the latest official rate of a central bank or tax authority.
+  llm: Get the latest official exchange rate of a central bank, tax or customs authority, with its date. Give source and target for one pair, or neither for the bank's full table. Use it for invoices, tax and accounting questions that need an official rate.
+parameters:
+  - name: bank
+    type: string
+    required: true
+    form: llm
+    label:
+      en_US: Bank code
+    human_description:
+      en_US: Code of the bank, for example ecb or rbi.
+    llm_description: Code of the central bank or authority, for example ecb, boe or rbi. Use list_central_banks to find a code.
+  - name: source
+    type: string
+    required: false
+    form: llm
+    label:
+      en_US: From currency
+    human_description:
+      en_US: Three-letter currency code, for example USD.
+    llm_description: ISO 4217 code of the currency to convert from, for example USD.
+  - name: target
+    type: string
+    required: false
+    form: llm
+    label:
+      en_US: To currency
+    human_description:
+      en_US: Three-letter currency code, for example EUR.
+    llm_description: ISO 4217 code of the currency to convert to, for example EUR.
+extra:
+  python:
+    source: tools/get_central_bank_rate.py

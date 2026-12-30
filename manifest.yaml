@@ -1,0 +1,30 @@
+version: 0.1.0
+type: plugin
+author: allratestoday
+name: allratestoday
+repo: https://github.com/AllRates-Today/allratestoday-dify
+contact: support@allratestoday.com
+label:
+  en_US: AllRatesToday
+description:
+  en_US: Official central bank exchange rates and live mid-market currency rates.
+icon: icon.png
+tags:
+  - finance
+resource:
+  memory: 268435456
+  permission: {}
+plugins:
+  tools:
+    - provider/allratestoday.yaml
+meta:
+  version: 0.0.1
+  arch:
+    - amd64
+    - arm64
+  runner:
+    language: python
+    version: "3.12"
+    entrypoint: main
+created_at: 2026-12-30T00:00:00Z
+privacy: PRIVACY.md
