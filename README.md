@@ -44,3 +44,5 @@ See [PRIVACY.md](PRIVACY.md).
 ## Support
 
 support@allratestoday.com or the issues page of the source repository.
+
+<sub>AllRatesToday is a trading name of ALLRATESTODAY LIMITED, registered in England and Wales, company number 17660007.</sub>
